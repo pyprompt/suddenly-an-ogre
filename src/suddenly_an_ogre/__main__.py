@@ -1,5 +1,4 @@
-from suddenly_an_ogre.content_view import content
-from views import Window
+from suddenly_an_ogre.content_view import Gamebook
 
-app = Window(content)
+app = Gamebook().window
 app.show()
