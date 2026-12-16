@@ -6,7 +6,7 @@ from pathlib import Path
 
 
 OPENING = "intro"
-INK_FILE = Path(__file__).with_name("upstream") / "ogre.ink"
+INK_FILE = Path(__file__).with_name("ogre.ink")
 KNOT = re.compile(r"==\s*(\w+)\s*")
 # A few upstream diverts end with a stray period; it isn't part of the knot name.
 CHOICE = re.compile(r"\*\s+\[(.+)\]\s*->\s*(\w+)\.?")
