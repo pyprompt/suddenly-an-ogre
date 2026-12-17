@@ -1,6 +1,6 @@
 [project]
 name = "suddenly-an-ogre"
-version = "0.1.1"
+version = "0.1.2"
 description = "An offline, choose-your-own-path fantasy gamebook designed for Apple Watch screens."
 readme = "README.md"
 requires-python = ">=3.15"
@@ -11,4 +11,4 @@ requires-version = ">=2.5.1"
 color = "#EBC282"
 icon = "appicon.png"
 name = "Suddenly an Ogre"
-platforms = ["iphone", "ipad", "mac", "vision", "watch", "clip"]
+platforms = ["ios", "mac", "vision", "watch", "clip"]
