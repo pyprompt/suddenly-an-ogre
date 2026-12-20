@@ -180,5 +180,4 @@ class Gamebook:
                 .padding(12, edges="top")
                 .padding(16, edges="bottom")
                 .size(max_width=420)
-                .size(max_width=float("inf"))
         ).background(INK)
