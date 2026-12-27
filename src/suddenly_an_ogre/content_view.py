@@ -1,5 +1,6 @@
 """A single-column reader sized for the smallest watch screens."""
 
+import platform
 from collections.abc import Callable
 from functools import lru_cache, partial
 from pathlib import Path
@@ -18,6 +19,8 @@ RULE = "#344B3E"
 PAPER = "#F4EDDD"
 MUTED = "#AABDB0"
 GOLD = "#EBC282"
+# About as many words on a line on a TV, whose text is nearly twice as large.
+PAGE_WIDTH = 1200 if platform.system() == "tvOS" else 600
 COVER = Path(__file__).with_name("art") / "cover-forest.jpg"
 SCENE_SYMBOLS = {
     "trail": "tree.fill",
@@ -179,5 +182,5 @@ class Gamebook:
                 .padding(12, edges="horizontal")
                 .padding(12, edges="top")
                 .padding(16, edges="bottom")
-                .size(max_width=600)
+                .size(max_width=PAGE_WIDTH)
         ).background(INK)
