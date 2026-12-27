@@ -19,8 +19,11 @@ RULE = "#344B3E"
 PAPER = "#F4EDDD"
 MUTED = "#AABDB0"
 GOLD = "#EBC282"
-# About as many words on a line on a TV, whose text is nearly twice as large.
-PAGE_WIDTH = 1200 if platform.system() == "tvOS" else 600
+# A TV's text is nearly twice as large, and the button in focus grows by a tenth, past the page's text.
+TV = platform.system() == "tvOS"
+PAGE_WIDTH = 1360 if TV else 600
+MARGIN = 80 if TV else 12
+MARKER = 36 if TV else 20
 COVER = Path(__file__).with_name("art") / "cover-forest.jpg"
 SCENE_SYMBOLS = {
     "trail": "tree.fill",
@@ -113,7 +116,7 @@ def choice_button(
                 .bold()
                 .monospaced()
                 .foreground(GOLD)
-                .size(width=20, height=20)
+                .size(width=MARKER, height=MARKER)
                 .background(Rectangle(INK, corner_radius=5))
         )
     parts.append(Text(label).font(Font.CALLOUT).align(Alignment.LEADING))
@@ -179,7 +182,7 @@ class Gamebook:
 
         return ScrollView(
             VStack(*flow, alignment=Alignment.LEADING, spacing=12)
-                .padding(12, edges="horizontal")
+                .padding(MARGIN, edges="horizontal")
                 .padding(12, edges="top")
                 .padding(16, edges="bottom")
                 .size(max_width=PAGE_WIDTH)
