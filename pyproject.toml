@@ -1,6 +1,6 @@
 [project]
 name = "suddenly-an-ogre"
-version = "0.1.2"
+version = "0.1.3a1"
 description = "An offline, choose-your-own-path fantasy gamebook designed for Apple Watch screens."
 readme = "README.md"
 requires-python = ">=3.15"
