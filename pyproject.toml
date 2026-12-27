@@ -11,4 +11,4 @@ requires-version = ">=2.5.1"
 color = "#EBC282"
 icon = "appicon.png"
 name = "Suddenly an Ogre"
-platforms = ["ios", "mac", "vision", "watch", "clip"]
+platforms = ["ios", "mac", "vision", "tv", "watch", "clip"]
